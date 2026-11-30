@@ -6,6 +6,10 @@ low = 1
 high = 100
 guessed = False
 
+print("NUMBER DUNGEON - A SHORT TEXT-BASED STORY GAME BY ANSH MITTAL DIAB210119")
+print("MADE FOR HACK CLUB FOLKTALE - DEMO PROJECT")
+time.sleep(3)
+
 print("You walk into the slimy dungeon, preparing to fight off hordes of monsters.")
 time.sleep(2)
 print("However, to your surprise, you only see a single knight, holding the key to the door ahead.")
